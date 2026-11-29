@@ -1,16 +1,18 @@
-## Hi there 👋
+### `whoami`
 
-<!--
-**echoblancos/echoblancos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+System & network administrator by day keeping servers patched,
+networks routed, and the boring-but-critical things running.
 
-Here are some ideas to get you started:
+Off the clock I switch sides: red teaming, pentesting, building
+labs to break, and writing my own tooling in Rust and Python.
+Knowing how infrastructure is built from the inside makes it a
+lot easier to see where it gives way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Focus:** red team tradecraft · tool development · Active Directory
+· Linux & web · detection as much as evasion
+
+**Certs:** CRTP · CRTO (in progress)
+
+**Writeups & notes:** echoblancos.com
+
+*Enjoy (or not).*
